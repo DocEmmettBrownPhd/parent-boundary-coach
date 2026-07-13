@@ -1,0 +1,35 @@
+﻿{
+    "schema_version":  2,
+    "as_of":  "2026-07-13T15:30:20.5864572-04:00",
+    "project_id":  "parent-boundary-coach",
+    "project_name":  "parent-boundary-coach",
+    "profile":  "mixed",
+    "claimed_status":  null,
+    "verification_state":  "icm-audited",
+    "activity":  "active",
+    "health":  "unknown",
+    "priority":  "normal",
+    "scores":  {
+                   "product_completion":  null,
+                   "icm_alignment":  9,
+                   "ui_ux_quality":  null,
+                   "technical_health":  null
+               },
+    "evidence":  {
+                     "icm_audit":  "ICM-AUDIT.auto.md",
+                     "completion_source":  null,
+                     "task_count":  0,
+                     "completed_task_count":  0,
+                     "calculation":  "no measurable checklist found"
+                 },
+    "blockers":  {
+
+                 },
+    "next_action":  "Define an explicit task checklist so product completion can be measured",
+    "automation":  {
+                       "managed_by":  "ICM AUDIT",
+                       "completion_mode":  "checklist",
+                       "checklist":  null,
+                       "last_recalculated_at":  "2026-07-13T15:30:20.5864572-04:00"
+                   }
+}
