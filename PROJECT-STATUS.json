@@ -1,27 +1,27 @@
 ﻿{
     "schema_version":  2,
-    "as_of":  "2026-07-13T21:51:46.1127840-04:00",
+    "as_of":  "2026-07-14T08:49:57.6494480-04:00",
     "project_id":  "parent-boundary-coach",
     "project_name":  "Parent Boundary Coach",
     "profile":  "mixed",
     "claimed_status":  null,
     "verification_state":  "icm-audited",
     "activity":  "active",
-    "health":  "unknown",
+    "health":  "blocked",
     "priority":  "normal",
     "scores":  {
-                   "product_completion":  null,
+                   "product_completion":  50,
                    "icm_alignment":  32,
                    "ui_ux_quality":  null,
                    "technical_health":  10
                },
     "evidence":  {
                      "icm_audit":  "ICM-AUDIT.auto.md",
-                     "completion_source":  null,
-                     "task_count":  0,
-                     "completed_task_count":  0,
-                     "calculation":  "no measurable checklist found",
-                     "draft_checklist":  "TASKS-DRAFT.md",
+                     "completion_source":  "TASK_TRACKER.md",
+                     "task_count":  10,
+                     "completed_task_count":  5,
+                     "calculation":  "5 of 10 checklist tasks complete",
+                     "draft_checklist":  null,
                      "technical_audit":  "TECHNICAL-AUDIT.json",
                      "technical_audit_at":  "2026-07-14T00:35:28.132Z",
                      "ui_ux_audit":  "UI-UX-AUDIT.json"
@@ -29,11 +29,11 @@
     "blockers":  {
 
                  },
-    "next_action":  "Review TASKS-DRAFT.md at the human scope gate before using it for completion",
+    "next_action":  "Verify the cave, guilt-spiral, and absent-parent scenarios",
     "automation":  {
                        "managed_by":  "ICM AUDIT",
                        "completion_mode":  "checklist",
-                       "checklist":  null,
-                       "last_recalculated_at":  "2026-07-13T21:51:46.1127840-04:00"
+                       "checklist":  "TASK_TRACKER.md",
+                       "last_recalculated_at":  "2026-07-14T08:49:57.6494480-04:00"
                    }
 }

@@ -4,7 +4,7 @@
 
 - Project: `Parent Boundary Coach`
 - Path: `C:\Users\Tyrone\Projects\parent-boundary-coach`
-- Audit date: `2026-07-13 21:51:46 -04:00`
+- Audit date: `2026-07-14 08:49:57 -04:00`
 - Profile: `mixed`
 - Alignment: **Needs structural attention (32%)**
 
@@ -18,7 +18,7 @@ This is a capability audit, not a demand for identical folder names. Existing st
 | Project identity | Yes | Met | .icm.json; README.md |
 | Agent or contributor map | Yes | Met | AGENTS.md |
 | Task and context routing | Yes | Met | CONTEXT.md |
-| Current status and ownership | Yes | Met | PROJECT-STATUS.json |
+| Current status and ownership | Yes | Met | PROJECT-STATUS.json; TASK_TRACKER.md |
 | Goals, scope, or requirements | Yes | Missing | No evidence found within audit depth |
 | Plans, specs, or decisions | Yes | Missing | No evidence found within audit depth |
 | Stable reference and working artifact separation | Yes | Missing | No evidence found within audit depth |
