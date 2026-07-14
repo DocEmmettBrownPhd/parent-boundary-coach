@@ -1,8 +1,8 @@
 ﻿{
     "schema_version":  2,
-    "as_of":  "2026-07-13T15:30:20.5864572-04:00",
+    "as_of":  "2026-07-13T21:51:46.1127840-04:00",
     "project_id":  "parent-boundary-coach",
-    "project_name":  "parent-boundary-coach",
+    "project_name":  "Parent Boundary Coach",
     "profile":  "mixed",
     "claimed_status":  null,
     "verification_state":  "icm-audited",
@@ -11,25 +11,29 @@
     "priority":  "normal",
     "scores":  {
                    "product_completion":  null,
-                   "icm_alignment":  9,
+                   "icm_alignment":  32,
                    "ui_ux_quality":  null,
-                   "technical_health":  null
+                   "technical_health":  10
                },
     "evidence":  {
                      "icm_audit":  "ICM-AUDIT.auto.md",
                      "completion_source":  null,
                      "task_count":  0,
                      "completed_task_count":  0,
-                     "calculation":  "no measurable checklist found"
+                     "calculation":  "no measurable checklist found",
+                     "draft_checklist":  "TASKS-DRAFT.md",
+                     "technical_audit":  "TECHNICAL-AUDIT.json",
+                     "technical_audit_at":  "2026-07-14T00:35:28.132Z",
+                     "ui_ux_audit":  "UI-UX-AUDIT.json"
                  },
     "blockers":  {
 
                  },
-    "next_action":  "Define an explicit task checklist so product completion can be measured",
+    "next_action":  "Review TASKS-DRAFT.md at the human scope gate before using it for completion",
     "automation":  {
                        "managed_by":  "ICM AUDIT",
                        "completion_mode":  "checklist",
                        "checklist":  null,
-                       "last_recalculated_at":  "2026-07-13T15:30:20.5864572-04:00"
+                       "last_recalculated_at":  "2026-07-13T21:51:46.1127840-04:00"
                    }
 }

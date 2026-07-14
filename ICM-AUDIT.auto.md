@@ -2,11 +2,11 @@
 
 ## Summary
 
-- Project: `parent-boundary-coach`
+- Project: `Parent Boundary Coach`
 - Path: `C:\Users\Tyrone\Projects\parent-boundary-coach`
-- Audit date: `2026-07-13 15:30:20 -04:00`
+- Audit date: `2026-07-13 21:51:46 -04:00`
 - Profile: `mixed`
-- Alignment: **Needs structural attention (9%)**
+- Alignment: **Needs structural attention (32%)**
 
 This is a capability audit, not a demand for identical folder names. Existing structures count when they provide equivalent routing, ownership, verification, and handoff clarity.
 
@@ -14,11 +14,11 @@ This is a capability audit, not a demand for identical folder names. Existing st
 
 | Capability | Expected | Status | Evidence |
 |---|---|---|---|
-| ICM foundations and source basis | Yes | Missing | No evidence found within audit depth |
-| Project identity | Yes | Met | README.md |
-| Agent or contributor map | Yes | Missing | No evidence found within audit depth |
-| Task and context routing | Yes | Missing | No evidence found within audit depth |
-| Current status and ownership | Yes | Missing | No evidence found within audit depth |
+| ICM foundations and source basis | Yes | Met | .icm.json |
+| Project identity | Yes | Met | .icm.json; README.md |
+| Agent or contributor map | Yes | Met | AGENTS.md |
+| Task and context routing | Yes | Met | CONTEXT.md |
+| Current status and ownership | Yes | Met | PROJECT-STATUS.json |
 | Goals, scope, or requirements | Yes | Missing | No evidence found within audit depth |
 | Plans, specs, or decisions | Yes | Missing | No evidence found within audit depth |
 | Stable reference and working artifact separation | Yes | Missing | No evidence found within audit depth |
@@ -26,7 +26,7 @@ This is a capability audit, not a demand for identical folder names. Existing st
 | Human review gates | Yes | Missing | No evidence found within audit depth |
 | Production work boundary | Yes | Missing | No evidence found within audit depth |
 | Feature and integration isolation | Yes | Missing | No evidence found within audit depth |
-| Review and verification | Yes | Missing | No evidence found within audit depth |
+| Review and verification | Yes | Met | TECHNICAL-AUDIT.json; TECHNICAL-AUDIT.md; UI-UX-AUDIT.json; UI-UX-AUDIT.md |
 | Delivery, release, or handoff | Yes | Missing | No evidence found within audit depth |
 | Operations and maintenance | Yes | Missing | No evidence found within audit depth |
 | Technical reference | Yes | Missing | No evidence found within audit depth |
@@ -39,13 +39,10 @@ This is a capability audit, not a demand for identical folder names. Existing st
 
 ## Critical Findings
 
-- Missing agent or contributor map.
-- Missing task and context routing.
+- None detected automatically.
 
 ## Should-Fix Findings
 
-- Add or identify evidence for icm foundations and source basis.
-- Add or identify evidence for current status and ownership.
 - Add or identify evidence for goals, scope, or requirements.
 - Add or identify evidence for plans, specs, or decisions.
 - Add or identify evidence for stable reference and working artifact separation.
@@ -53,7 +50,6 @@ This is a capability audit, not a demand for identical folder names. Existing st
 - Add or identify evidence for human review gates.
 - Add or identify evidence for production work boundary.
 - Add or identify evidence for feature and integration isolation.
-- Add or identify evidence for review and verification.
 - Add or identify evidence for delivery, release, or handoff.
 - Add or identify evidence for operations and maintenance.
 - Add or identify evidence for technical reference.
@@ -80,24 +76,19 @@ This is a capability audit, not a demand for identical folder names. Existing st
 
 ## Recommended Migration Order
 
-1. Establish agent or contributor map using the project's native structure.
-2. Establish task and context routing using the project's native structure.
-3. Establish icm foundations and source basis using the project's native structure.
-4. Establish current status and ownership using the project's native structure.
-5. Establish goals, scope, or requirements using the project's native structure.
-6. Establish plans, specs, or decisions using the project's native structure.
-7. Establish stable reference and working artifact separation using the project's native structure.
-8. Establish explicit stage contracts using the project's native structure.
-9. Establish human review gates using the project's native structure.
-10. Establish production work boundary using the project's native structure.
-11. Establish feature and integration isolation using the project's native structure.
-12. Establish review and verification using the project's native structure.
-13. Establish delivery, release, or handoff using the project's native structure.
-14. Establish operations and maintenance using the project's native structure.
-15. Establish technical reference using the project's native structure.
-16. Establish contextual tool, skill, or mcp routing using the project's native structure.
-17. Establish business, audience, or brand reference using the project's native structure.
-18. Establish client-safe and internal separation using the project's native structure.
-19. Establish recurring correction source-improvement loop using the project's native structure.
-20. Establish adaptation and validation process using the project's native structure.
-21. Re-run `ICM AUDIT` and complete the manual currentness review.
+1. Establish goals, scope, or requirements using the project's native structure.
+2. Establish plans, specs, or decisions using the project's native structure.
+3. Establish stable reference and working artifact separation using the project's native structure.
+4. Establish explicit stage contracts using the project's native structure.
+5. Establish human review gates using the project's native structure.
+6. Establish production work boundary using the project's native structure.
+7. Establish feature and integration isolation using the project's native structure.
+8. Establish delivery, release, or handoff using the project's native structure.
+9. Establish operations and maintenance using the project's native structure.
+10. Establish technical reference using the project's native structure.
+11. Establish contextual tool, skill, or mcp routing using the project's native structure.
+12. Establish business, audience, or brand reference using the project's native structure.
+13. Establish client-safe and internal separation using the project's native structure.
+14. Establish recurring correction source-improvement loop using the project's native structure.
+15. Establish adaptation and validation process using the project's native structure.
+16. Re-run `ICM AUDIT` and complete the manual currentness review.

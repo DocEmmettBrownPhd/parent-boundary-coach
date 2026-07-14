@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-14T01:36:31.317Z",
+  "project": "parent-boundary-coach",
+  "score": null,
+  "sourceFilesScanned": 0,
+  "runtime": {
+    "state": "not-applicable"
+  },
+  "findings": [
+    "No web application surface detected"
+  ]
+}

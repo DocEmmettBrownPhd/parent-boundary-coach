@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-14T00:35:28.133Z",
+  "project": "parent-boundary-coach",
+  "packageRoot": null,
+  "score": 10,
+  "checks": {
+    "gitIntegrity": {
+      "state": "passed"
+    },
+    "package": {
+      "state": "not-applicable",
+      "summary": "No root or first-level package.json"
+    },
+    "install": {
+      "state": "not-applicable"
+    },
+    "lintOrTypecheck": {
+      "state": "not-configured"
+    },
+    "tests": {
+      "state": "not-configured"
+    },
+    "build": {
+      "state": "not-configured"
+    },
+    "dependencyAudit": {
+      "state": "not-applicable"
+    }
+  }
+}
