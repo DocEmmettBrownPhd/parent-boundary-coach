@@ -4,7 +4,7 @@
 
 | Task | Load |
 |---|---|
-| Check current state | `PROJECT-STATUS.json`, then its evidence files |
+| Check current state | Current plans, task trackers, and implementation evidence |
 | Review implementation health | `TECHNICAL-AUDIT.md` |
 | Review interface quality | `UI-UX-AUDIT.md` |
 | Plan the next approved unit | Active checklist; use `TASKS-DRAFT.md` only as a proposal |
