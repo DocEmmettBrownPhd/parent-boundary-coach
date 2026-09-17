@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parentboundarycoach">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parent Boundary Coach — Coach Vera</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@3/dist/full.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background: #fbf7f2; }
+    .bubble-coach { background: #fff; border: 1px solid #e8ddd2; }
+    .bubble-parent { background: #2f5d50; color: #fff; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col items-center py-8 px-4">
+
+  <div class="w-full max-w-2xl">
+    <div class="text-center mb-6">
+      <h1 class="text-3xl font-bold" style="color:#2f5d50">Coach Vera</h1>
+      <p class="text-sm text-gray-500 mt-1">A boundary coach for parents who keep saying yes when they mean no.</p>
+    </div>
+
+    <div id="chat-log" class="space-y-4 mb-4 min-h-[300px] max-h-[55vh] overflow-y-auto p-1"></div>
+
+    <form id="chat-form" class="flex gap-2">
+      <input
+        id="chat-input"
+        type="text"
+        placeholder="Tell Vera what happened..."
+        class="input input-bordered flex-1"
+        autocomplete="off"
+        required
+      />
+      <button id="send-btn" type="submit" class="btn" style="background:#2f5d50;color:#fff;">Send</button>
+    </form>
+
+    <p class="text-center text-xs text-gray-400 mt-6">
+      This is a demo coaching assistant, not a licensed therapist. For real crises, contact a professional.
+    </p>
+  </div>
+
+  <script type="module">
+    const log = document.getElementById('chat-log')
+    const form = document.getElementById('chat-form')
+    const input = document.getElementById('chat-input')
+    const sendBtn = document.getElementById('send-btn')
+
+    const messages = []
+
+    function addBubble(role, text) {
+      const wrap = document.createElement('div')
+      wrap.className = role === 'coach' ? 'flex justify-start' : 'flex justify-end'
+      const bubble = document.createElement('div')
+      bubble.className = `${role === 'coach' ? 'bubble-coach' : 'bubble-parent'} rounded-2xl px-4 py-2 max-w-[80%] text-sm whitespace-pre-wrap`
+      bubble.textContent = text
+      wrap.appendChild(bubble)
+      log.appendChild(wrap)
+      log.scrollTop = log.scrollHeight
+      return bubble
+    }
+
+    addBubble('coach', "Hi. I'm Coach Vera. Tell me what happened — a moment where you said yes when you meant no, or one that's coming up and you're bracing for.")
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault()
+      const text = input.value.trim()
+      if (!text) return
+
+      addBubble('parent', text)
+      messages.push({ role: 'parent', content: text })
+      input.value = ''
+      sendBtn.disabled = true
+      const thinking = addBubble('coach', '…')
+
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages })
+        })
+        const data = await res.json()
+        if (!res.ok) throw new Error(data.error || 'Something went wrong.')
+        thinking.textContent = data.reply
+        messages.push({ role: 'coach', content: data.reply })
+      } catch (err) {
+        thinking.textContent = err.message
+      } finally {
+        sendBtn.disabled = false
+        input.focus()
+      }
+    })
+  </script>
+</body>
+</html>
