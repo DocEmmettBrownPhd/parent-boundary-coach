@@ -126,6 +126,6 @@ Coach Vera is the person who slows you down before you decide, makes you think o
 
 ## Submission
 
-Built by [@Georgewashingtoncarver](https://github.com/Georgewashingtoncarver) using interpretable context methodology.
+Built by [@DocEmmettBrownPhd](https://github.com/DocEmmettBrownPhd) using interpretable context methodology.
 
 **Coach Vera** is a parent boundary coach for parents who love their children and have somehow ended up saying yes when they mean no. She works specifically with the moment before the decision — the guilt, the pressure, the automatic cave — and coaches parents to pause, think it through, and decide from their values instead of their fear.
